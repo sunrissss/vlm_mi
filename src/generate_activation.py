@@ -3,6 +3,7 @@ import argparse
 import pandas as pd
 from transformers import AutoTokenizer, AutoModelForCausalLM
 from tqdm import tqdm
+import os
 
 
 class Hook:

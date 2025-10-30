@@ -1,0 +1,23 @@
+Random seed set as 0
+Type of interested_tokens: <class 'set'>
+Length of interested_tokens: 23
+Elements of interested_tokens: {6914, 33026, 33413, 7184, 25494, 791, 10267, 4897, 4516, 40, 2100, 36539, 78012, 14524, 4800, 14144, 578, 3011, 89290, 5451, 81122, 358, 5629}
+Loading RecursiveThinkingModel...
+Loaded interested_tokens_ids: Type=<class 'set'>, Length=23
+Loaded token IDs: {6914, 33026, 33413, 7184, 25494, 791, 10267, 4897, 4516, 40, 2100, 36539, 78012, 14524, 4800, 14144, 578, 3011, 89290, 5451, 81122, 358, 5629}
+Traceback (most recent call last):
+  File "/home/yanzhe/MI-Peaks/src/applications/RR_evaluate.py", line 496, in <module>
+    setup(args)
+  File "/home/yanzhe/MI-Peaks/src/applications/RR_evaluate.py", line 92, in setup
+    llm = RecursiveThinkingModel(
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yanzhe/MI-Peaks/src/applications/RR_model.py", line 24, in __init__
+    self.base_model = AutoModelForCausalLM.from_pretrained(base_model_name, device='auto')
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yanzhe/.conda/envs/mi/lib/python3.11/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yanzhe/.conda/envs/mi/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4097, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LlamaForCausalLM.__init__() got an unexpected keyword argument 'device'

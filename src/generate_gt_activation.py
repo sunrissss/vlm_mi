@@ -86,6 +86,8 @@ def main():
     if layers == [-1]:
         layers = list(range(len(model.model.layers)))
 
+    device = model.device
+
     acts = get_acts(solution_list, tokenizer, model, layers, device, token_pos=-1)
 
     # save representations

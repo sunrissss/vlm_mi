@@ -21,7 +21,7 @@ class RecursiveThinkingModel(torch.nn.Module):
         super().__init__()
 
 
-        self.base_model = AutoModelForCausalLM.from_pretrained(base_model_name)
+        self.base_model = AutoModelForCausalLM.from_pretrained(base_model_name, device_map='auto')
         self.tokenizer = AutoTokenizer.from_pretrained(base_model_name)
         self.tokenizer.pad_token = self.tokenizer.eos_token
 

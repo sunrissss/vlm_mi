@@ -3,6 +3,9 @@ set -x
 
 cd applications/
 
+export HF_ENDPOINT=https://hf-mirror.com
+export CUDA_VISIBLE_DEVICES=0,1,2,3
+
 PROMPT_TYPE="deepseek-math"
 SPLIT="test"
 NUM_TEST_SAMPLE=-1
@@ -10,10 +13,10 @@ LOG_DIR=your_log/$(date +%m-%d_%H-%M)
 mkdir -p $LOG_DIR
 
 
-gpu_counter=0
+gpu_counter=0,1,2,3
 
 
-model_path='your_dir/DeepSeek-R1-Distill-Llama-8B'
+model_path='deepseek-ai/DeepSeek-R1-Distill-Llama-8B'
 
 datasets=(
     "aime24" 
